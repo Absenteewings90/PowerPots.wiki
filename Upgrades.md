@@ -14,7 +14,7 @@ This upgrade will speed up the pot with out having to upgrade the pot
 
 # Output Upgrade
 
-This Upgrade will multiply the amout you get by 1.5x
+This Upgrade will multiply the amount you get by 2x and it does stack
 
 # Energy Upgrade
 
