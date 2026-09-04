@@ -2,4 +2,7 @@ Welcome to the PowerPots unoffical wiki and here will get to know what the recip
 
 # **Quick Links**
 [Issue & Suggestions](https://github.com/Absenteewings90/PowerPots/issues)
+
 [Recipes](https://github.com/Absenteewings90/PowerPots/wiki/Recipes)
+
+[Upgrades](https://github.com/Absenteewings90/PowerPots/wiki/Upgrades)
